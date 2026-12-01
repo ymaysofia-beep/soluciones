@@ -6,5 +6,5 @@ window.SITE_CONFIG = {
   // Tu nombre legal completo, tal como aparece en tu RFC (eres persona física).
   legalName: 'Sofía Ymay',
   // Correo para soporte, facturación y derechos sobre datos personales.
-  email: '',
+  email: 'ymaysoluciones@gmail.com',
 };
