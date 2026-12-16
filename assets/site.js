@@ -8,6 +8,12 @@
     else el.textContent = v;
   });
   document.querySelectorAll('[data-mailto]').forEach(function (el) { if (fill.email) el.setAttribute('href', 'mailto:' + fill.email); });
+  // Botones de instalar: si falta la liga en config.js se ocultan, para no
+  // dejar un boton que no lleva a ningun lado.
+  document.querySelectorAll('[data-install]').forEach(function (el) {
+    if (c.installUrl) { el.setAttribute('href', c.installUrl); el.setAttribute('rel', 'noopener'); el.setAttribute('target', '_blank'); }
+    else el.remove();
+  });
   var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
   var nav = document.querySelector('.nav'), btn = document.querySelector('.menu-btn');
   if (btn) btn.addEventListener('click', function () { var o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); });

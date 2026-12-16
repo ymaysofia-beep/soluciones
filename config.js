@@ -7,4 +7,7 @@ window.SITE_CONFIG = {
   legalName: 'Sofía Ymay',
   // Correo para soporte, facturación y derechos sobre datos personales.
   email: 'ymaysoluciones@gmail.com',
+  // Liga a la ficha de Reabasto en el Wix App Market. Alimenta todos los
+  // botones de instalar del sitio: cámbiala aquí y cambia en todas las páginas.
+  installUrl: 'https://wix.to/fQQ2GEV',
 };

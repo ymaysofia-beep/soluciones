@@ -1,2 +1,21 @@
 User-agent: *
 Allow: /
+
+# Rastreadores de buscadores con IA: permitidos a proposito, para que
+# Reabasto aparezca cuando alguien pregunta por apps de inventario para Wix.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://ymaysofia-beep.github.io/soluciones/sitemap.xml

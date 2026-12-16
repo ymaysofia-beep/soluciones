@@ -278,3 +278,14 @@ footer{margin-top:40px;background:#fff;border-top:1px solid var(--line);padding:
   .showcase{margin-top:40px}
   .foot{grid-template-columns:1fr}
 }
+
+/* Preguntas frecuentes */
+.faq{display:grid;gap:12px;max-width:820px}
+.faq-item{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:0;overflow:hidden}
+.faq-item summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary h3{margin:0;font-size:1.02rem;line-height:1.4}
+.faq-item summary::after{content:"";width:10px;height:10px;flex:0 0 auto;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s ease}
+.faq-item[open] summary::after{transform:rotate(-135deg)}
+.faq-item p{margin:0;padding:0 22px 20px;color:var(--muted);max-width:68ch}
+.faq-item:hover{border-color:var(--line-strong,var(--line))}
