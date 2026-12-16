@@ -9,5 +9,5 @@ window.SITE_CONFIG = {
   email: 'ymaysoluciones@gmail.com',
   // Liga a la ficha de Reabasto en el Wix App Market. Alimenta todos los
   // botones de instalar del sitio: cámbiala aquí y cambia en todas las páginas.
-  installUrl: 'https://wix.to/fQQ2GEV',
+  installUrl: 'https://www.wix.com/app-market/29def410-b87c-407e-b76a-6af388082c19',
 };
